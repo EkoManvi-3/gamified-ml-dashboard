@@ -1,0 +1,1 @@
+CREATE TABLE progress (id INT, exp_points INT);
